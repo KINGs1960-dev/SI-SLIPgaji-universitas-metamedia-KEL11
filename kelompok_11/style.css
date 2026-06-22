@@ -1,0 +1,29 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background: #eef2f7; color: #222; }
+a { color: #1d4ed8; text-decoration: none; }
+header.topbar { background: #0f172a; color: #fff; padding: 12px 20px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; }
+header.topbar .brand { font-size: 1.2rem; font-weight: 700; }
+header.topbar nav a { margin-left: 14px; color: #cbd5e1; }
+header.topbar nav a:hover { color: #fff; }
+.container { max-width: 1080px; margin: 24px auto; padding: 0 18px; }
+.page-container { min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 24px; background: #eef2f7; }
+.box { background: #fff; border-radius: 10px; padding: 24px; box-shadow: 0 18px 50px rgba(0,0,0,.08); }
+.login-card { width: 360px; }
+form label { display: block; margin: 12px 0 6px; font-weight: 600; }
+input[type=text], input[type=password], input[type=number], select { width: 100%; padding: 10px 12px; border: 1px solid #cbd5e1; border-radius: 8px; }
+button { border: none; background: #2563eb; color: #fff; padding: 12px 18px; border-radius: 8px; cursor: pointer; margin-top: 16px; }
+button:hover { background: #1d4ed8; }
+.alert { background: #fee2e2; border: 1px solid #fecaca; color: #b91c1c; padding: 10px 12px; border-radius: 8px; }
+.hero { background: #fff; padding: 20px 24px; margin-bottom: 20px; border-radius: 14px; box-shadow: 0 10px 30px rgba(15,23,42,.08); }
+.hero h1 { margin: 0 0 8px; }
+.cards { display: grid; grid-template-columns: repeat(auto-fit,minmax(220px,1fr)); gap: 18px; margin-bottom: 20px; }
+.card, .small-card { background: #fff; padding: 20px; border-radius: 14px; box-shadow: 0 10px 30px rgba(15,23,42,.06); }
+.small-card p { font-size: 2rem; margin: 0; color: #0f172a; }
+table { width: 100%; border-collapse: collapse; }
+th, td { padding: 12px 10px; border-bottom: 1px solid #e2e8f0; text-align: left; }
+th { background: #f8fafc; }
+.btn { display: inline-block; padding: 6px 12px; background: #2563eb; color: #fff; border-radius: 8px; }
+.btn:hover { background: #1d4ed8; }
+.search-row { display: flex; gap: 12px; flex-wrap: wrap; margin: 14px 0; }
+.search-row input, .search-row select { max-width: 320px; }
+@media (max-width: 720px) { header.topbar nav { width: 100%; margin-top: 10px; } }
